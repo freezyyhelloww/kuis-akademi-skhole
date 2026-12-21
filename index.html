@@ -179,7 +179,7 @@ function ask() {
   const q = S.qs[S.i];
   $('prog').textContent = `Soal ${S.i + 1} / ${S.qs.length}`;
   $('sec').textContent = q.s;
-  $('pts').textContent = S.pts;
+  $('pts').textContent = S.pts.toLocaleString('id-ID');
   $('qtext').textContent = q.q;
   $('opts').innerHTML = q.o.map((t, k) => `<button class="opt" data-k="${k}"></button>`).join('');
   [...$('opts').children].forEach((b, k) => b.textContent = q.o[k]);
@@ -215,9 +215,9 @@ function answer(k) {
 function reveal(k) {
   const q = S.qs[S.i], right = k >= 0 && q.o[k] === q.a;
   [...$('opts').children].forEach((b, j) => { b.disabled = true; b.classList.add(q.o[j] === q.a ? 'right' : (j === k ? 'wrong' : 'dim')); });
-  $('pts').textContent = S.pts;
+  $('pts').textContent = S.pts.toLocaleString('id-ID');
   $('fb').className = 'fb show ' + (right ? 'ok' : 'no');
-  $('fbTitle').textContent = right ? `Benar! +${S.gain}${S.streak >= 3 ? ' (streak ' + S.streak + ')' : ''}` : (k < 0 ? 'Waktu habis!' : 'Belum tepat');
+  $('fbTitle').textContent = right ? `Benar! +${S.gain.toLocaleString('id-ID')}${S.streak >= 3 ? ' (streak ' + S.streak + ')' : ''}` : (k < 0 ? 'Waktu habis!' : 'Belum tepat');
   $('fbText').textContent = (right ? '' : `Jawaban: ${q.a}. `) + q.e;
   $('next').textContent = S.i + 1 < S.qs.length ? 'Lanjut' : 'Lihat hasil';
   $('next').focus({ preventScroll: true });
