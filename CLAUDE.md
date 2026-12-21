@@ -40,7 +40,7 @@
    - Server juga menolak skor yang tidak mungkin, yaitu kalau `score` di luar `correct × 600` sampai `correct × 1100`.
 
 ## File pendamping (di luar folder ini)
-- Catatan: 67 soal tambahan (Desember 2026) disusun dari modul dan hanya ada di `index.html`. File xlsx Quizizz sudah diperbarui ke 120 soal (sheet pertama berisi semua soal, lalu satu sheet per Day). `questions.py` belum ikut diperbarui.
+- Catatan: 67 soal tambahan (Desember 2026) disusun dari modul dan ada di `index.html`. File xlsx Quizizz sudah diperbarui ke 120 soal (sheet pertama berisi semua soal, lalu satu sheet per Day). `questions.py` belum ikut diperbarui.
 - `questions.py`: sumber bank soal dalam bentuk (section, soal, jawaban benar, 3 pengecoh, pembahasan).
 - `Kuis Skhole untuk Quizizz.xlsx`: soal yang sama dalam format impor Quizizz/Wayground.
 - `Modul Pencerdasan Angkatan Skhole 2026.pdf`: modul rangkuman materi (font Times, 12 pt, spasi 1,5, judul 14 pt).
